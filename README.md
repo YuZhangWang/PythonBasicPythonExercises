@@ -30,7 +30,7 @@
 | 原始目录 | `Python/02BasicPythonExercises` |
 | 早期聚合仓库 | [`Python-Demo`](https://github.com/YuZhangWang/Python-Demo) |
 | 独立仓库 | [`PythonBasicPythonExercises`](https://github.com/YuZhangWang/PythonBasicPythonExercises) |
-| 配套博客 | [Basic Python Exercises](https://yuzhang.wang/project-python-basic-python-exercises/) |
+| 配套博客 | [Basic Python Exercises](https://yuzhang.wang/289-python-basic-python-exercises/) |
 
 ## 目录结构
 
@@ -116,7 +116,7 @@ print("Hello World!")
 
 ## 相关文章
 
-- 博客文章：[Basic Python Exercises](https://yuzhang.wang/project-python-basic-python-exercises/)
+- 博客文章：[Basic Python Exercises](https://yuzhang.wang/289-python-basic-python-exercises/)
 - GitHub 仓库：[PythonBasicPythonExercises](https://github.com/YuZhangWang/PythonBasicPythonExercises)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
